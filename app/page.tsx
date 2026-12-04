@@ -211,6 +211,8 @@ export default async function HomePage() {
                       src={machine.images[0].asset.url}
                       alt={`${machine.name} - used machine for sale`}
                       fill
+                      unoptimized
+                      sizes="(max-width: 640px) 100vw, (max-width: 768px) 50vw, 25vw"
                       className="object-cover"
                     />
                   </div>
