@@ -215,6 +215,7 @@ export default async function InventoryPage() {
                     }
                     width={600}
                     height={400}
+                    unoptimized
                     className="object-cover w-full h-48"
                   />
                 ) : (
