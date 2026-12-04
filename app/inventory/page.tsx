@@ -5,10 +5,6 @@ import { client } from '@/lib/sanityClient';
 import Link from 'next/link';
 import Image from 'next/image';
 import { Metadata } from 'next';
-import imageUrlBuilder from '@sanity/image-url';
-
-const builder = imageUrlBuilder(client);
-const urlFor = (source: any) => builder.image(source);
 
 export const metadata: Metadata = {
   title: 'Used CNC Machines for Sale | CNC Mills, Lathes & Machinery',
@@ -58,10 +54,12 @@ interface Machine {
   name: string;
   slug: { current: string };
   yearOfMfg?: number;
-  thumbnail?: {
-    asset?: any;
+  images?: {
+    asset?: {
+      url?: string;
+    };
     alt?: string;
-  };
+  }[];
   category?: {
     slug?: { current: string };
   };
@@ -94,8 +92,8 @@ export default async function InventoryPage() {
       name,
       slug,
       yearOfMfg,
-      "thumbnail": images[0]{
-        asset,
+      images[]{
+        asset->{ url },
         alt
       },
       category->{
@@ -108,11 +106,14 @@ export default async function InventoryPage() {
   `);
 
   const subcategoriesByCategory: Record<string, Subcategory[]> = {};
+
   subcategories.forEach((subcat) => {
     const parentId = subcat.parentCategory._ref;
+
     if (!subcategoriesByCategory[parentId]) {
       subcategoriesByCategory[parentId] = [];
     }
+
     subcategoriesByCategory[parentId].push(subcat);
   });
 
@@ -205,11 +206,11 @@ export default async function InventoryPage() {
                 className="border rounded-md overflow-hidden hover:shadow-md transition"
               >
 
-                {machine.thumbnail?.asset ? (
+                {machine.images?.[0]?.asset?.url ? (
                   <Image
-                    src={urlFor(machine.thumbnail.asset).width(600).height(400).url()}
+                    src={machine.images[0].asset.url}
                     alt={
-                      machine.thumbnail.alt ||
+                      machine.images[0].alt ||
                       `${machine.name} machine for sale`
                     }
                     width={600}
@@ -342,7 +343,7 @@ export default async function InventoryPage() {
         </p>
 
         <p>
-          If you do not see the particular brand or model you need in our
+          If you do not see the particular brand or model you need in your
           current inventory, contact us. We can discuss your equipment
           requirements and explore sourcing opportunities through our
           industry network. Our goal is to help manufacturers find the right
