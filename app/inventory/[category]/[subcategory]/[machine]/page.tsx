@@ -156,7 +156,7 @@ export async function generateMetadata({
     `Used ${fullName} for sale at Concord Machine Tools. Contact us for pricing, specifications, availability, and additional machine details. Stock #${machine.stockNumber}.`;
 
   return {
-    title: `Used ${fullName} for Sale | Concord Machine Tools`,
+    title: `Used ${fullName} for Sale`,
     description: metaDescription,
 
     alternates: {
