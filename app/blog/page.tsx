@@ -7,7 +7,7 @@ import Link from 'next/link'
 import { client } from '@/lib/sanityClient'
 
 export const metadata: Metadata = {
-  title: 'Blog | Concord Machine Tools',
+  title: 'Blog',
   description:
     'Insights, guides, and industry knowledge on CNC and metalworking machinery from Concord Machine Tools.',
 }
