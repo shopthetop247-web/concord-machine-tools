@@ -8,7 +8,7 @@ import { client } from '@/lib/sanityClient';
 export const metadata: Metadata = {
   title: {
     absolute:
-      'Used CNC Machines for Sale | Buy & Sell Used CNC Machinery | Concord Machine Tools',
+      'Used CNC Machines for Sale | Concord Machine Tools',
   },
   description:
     'Concord Machine Tools buys, sells, and brokers used CNC machines nationwide. Browse used CNC mills, lathes, machining centers, and industrial machinery or request a machinery valuation.',
