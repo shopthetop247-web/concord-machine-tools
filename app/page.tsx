@@ -7,17 +7,19 @@ import { client } from '@/lib/sanityClient';
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Used CNC Machines for Sale | Concord Machine Tools',
+    absolute:
+      'Used CNC Machines for Sale | Buy & Sell Used CNC Machinery | Concord Machine Tools',
   },
   description:
-    'Buy and sell used CNC machines and industrial machinery with Concord Machine Tools. Browse CNC mills, lathes, machining centers, and fabrication equipment.',
+    'Concord Machine Tools buys, sells, and brokers used CNC machines nationwide. Browse used CNC mills, lathes, machining centers, and industrial machinery or request a machinery valuation.',
   alternates: {
     canonical: 'https://www.concordmt.com',
   },
   openGraph: {
-    title: 'Used CNC Machines for Sale | Concord Machine Tools',
+    title:
+      'Used CNC Machines for Sale | Buy & Sell Used CNC Machinery | Concord Machine Tools',
     description:
-      'Buy and sell used CNC machines, machining centers, lathes, mills, and industrial manufacturing equipment with Concord Machine Tools.',
+      'Buy, sell, source, and value used CNC machines and industrial manufacturing equipment with Concord Machine Tools. Serving manufacturers throughout the United States.',
     url: 'https://www.concordmt.com',
     siteName: 'Concord Machine Tools',
     type: 'website',
@@ -34,19 +36,10 @@ export default async function HomePage() {
         name: 'Concord Machine Tools',
         url: 'https://www.concordmt.com',
         description:
-          'Concord Machine Tools is a Michigan-based dealer specializing in the purchase, sale, sourcing, and valuation of used CNC machines, metalworking machinery, and industrial manufacturing equipment. Serving manufacturers throughout the United States and worldwide.',
+          'Concord Machine Tools is a U.S. dealer of used CNC machinery and industrial manufacturing equipment specializing in the purchase, sale, sourcing, valuation, and brokerage of quality used machine tools. Based in Michigan, Concord Machine Tools serves manufacturers throughout the United States and worldwide.',
         foundingDate: '2002',
         telephone: '+1-248-224-3147',
         email: 'sales@concordmt.com',
-
-        address: {
-          '@type': 'PostalAddress',
-          streetAddress: '200 East Big Beaver Road',
-          addressLocality: 'Troy',
-          addressRegion: 'MI',
-          postalCode: '48083',
-          addressCountry: 'US',
-        },
 
         contactPoint: {
           '@type': 'ContactPoint',
@@ -67,6 +60,7 @@ export default async function HomePage() {
         knowsAbout: [
           'Used Machinery',
           'Used CNC Machines',
+          'Used CNC Machine Tools',
           'CNC Machining Centers',
           'CNC Lathes',
           'CNC Milling Machines',
@@ -80,11 +74,13 @@ export default async function HomePage() {
           'Stamping Presses',
           'Grinding Machines',
           'EDM Equipment',
-          'Used Machinery Purchasing',
+          'Used CNC Machinery Purchasing',
           'Industrial Equipment Sales',
+          'Used Machinery Brokerage',
           'Used Machinery Valuations',
           'Surplus Manufacturing Equipment',
           'Industrial Machinery Consulting',
+          'Manufacturing Equipment Sourcing',
         ],
       },
       {
@@ -133,20 +129,21 @@ export default async function HomePage() {
       <section className="bg-slate-900 text-white">
         <div className="max-w-6xl mx-auto px-6 py-20 text-center">
           <h1 className="text-4xl md:text-5xl font-semibold mb-6">
-            Used CNC Machines & Metalworking Machinery for Sale
+            Used CNC Machines for Sale & Used CNC Machinery Buyers
           </h1>
 
-          <p className="text-lg md:text-xl text-slate-300 max-w-3xl mx-auto mb-10">
-            Concord Machine Tools specializes in buying, selling, sourcing,
-            and valuing used CNC machines and industrial manufacturing
-            equipment for manufacturers throughout the United States and
-            worldwide.
+          <p className="text-lg md:text-xl text-slate-300 max-w-3xl mx-auto mb-8">
+            Concord Machine Tools is a U.S. dealer specializing in the
+            purchase, sale, sourcing, valuation, and brokerage of used CNC
+            machine tools and industrial manufacturing equipment. Based in
+            Michigan, we work with manufacturers and machine shops throughout
+            the United States and worldwide.
           </p>
 
           <p className="mb-10 text-base md:text-lg text-slate-300 max-w-4xl mx-auto leading-relaxed">
-            Browse our inventory of used CNC machining centers, CNC lathes,
-            milling machines, grinders, fabrication equipment, and other
-            metalworking machinery from leading manufacturers including{' '}
+            Browse used CNC machining centers, CNC lathes, milling machines,
+            grinders, fabrication equipment, and other metalworking machinery
+            from leading manufacturers including{' '}
             <Link href="/brands/haas" className="underline">
               Haas
             </Link>
@@ -170,14 +167,14 @@ export default async function HomePage() {
               href="/inventory"
               className="bg-blue-600 px-8 py-3 rounded-md hover:bg-blue-700 transition"
             >
-              View Inventory
+              Browse Used Machinery
             </Link>
 
             <Link
               href="/sell"
               className="border border-white px-8 py-3 rounded-md hover:bg-white hover:text-slate-900 transition"
             >
-              Sell Your Machine
+              Sell Your Machinery
             </Link>
           </div>
         </div>
@@ -191,11 +188,12 @@ export default async function HomePage() {
           </h2>
 
           <p className="text-center text-gray-700 max-w-3xl mx-auto mb-10">
-            Explore the latest additions to our used machinery inventory.
-            We regularly acquire quality CNC machining centers, CNC lathes,
-            fabrication equipment, manual machinery, and industrial
-            equipment from leading manufacturers. Check back often as
-            our inventory is updated with newly available machines.
+            Explore recently added machinery available through Concord Machine
+            Tools. Our inventory features used CNC machining centers, CNC
+            lathes, fabrication equipment, manual machinery, and industrial
+            manufacturing equipment from established machine tool
+            manufacturers. Inventory changes as additional machinery becomes
+            available.
           </p>
 
           <div className="grid sm:grid-cols-2 md:grid-cols-4 gap-6">
@@ -244,38 +242,118 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* HOMEPAGE SEO CONTENT */}
+      {/* COMPANY OVERVIEW */}
       <section className="max-w-5xl mx-auto px-6 py-16">
         <h2 className="text-2xl font-semibold mb-6 text-center">
-          Your Source for Used CNC Machines & Industrial Machinery
+          A Nationwide Dealer of Used CNC Machines & Industrial Machinery
         </h2>
 
         <p className="text-gray-700 mb-6 leading-relaxed">
           Concord Machine Tools is a U.S. dealer of used CNC machine tools
-          and industrial manufacturing equipment, specializing in the
-          purchase, sale, sourcing, and valuation of quality used machinery.
-          We work with manufacturers, machine shops, and production
-          facilities looking to buy or sell CNC machining centers, CNC
-          lathes, milling machines, grinders, fabrication equipment, and
-          other metalworking machinery.
+          and industrial manufacturing equipment. Since 2002, we have
+          specialized in helping manufacturers and machine shops buy, sell,
+          source, and evaluate quality used machinery. Based in Michigan,
+          Concord works with equipment buyers and sellers throughout the
+          United States and internationally.
         </p>
 
         <p className="text-gray-700 mb-10 leading-relaxed">
-          Our inventory includes equipment from established manufacturers
-          and covers a wide range of manufacturing applications. Whether
-          you need a vertical machining center, horizontal machining center,
-          CNC turning center, Swiss-type lathe, or metal fabrication machine,
-          our team can help you identify equipment that meets your
-          requirements.{' '}
+          Our business focuses on used CNC machining centers, CNC turning
+          centers, CNC lathes, milling machines, Swiss-type lathes, grinders,
+          and a broad range of metalworking and fabrication equipment. Whether
+          you are looking to purchase a machine, sell surplus equipment, or
+          locate a specific machine tool, our team can help you explore
+          available opportunities.{' '}
           <Link
             href="/inventory"
             className="text-blue-600 underline"
           >
-            Browse our complete used machinery inventory
+            Browse our used machinery inventory
           </Link>{' '}
-          or contact us for assistance locating a specific machine.
+          or contact us to discuss your equipment requirements.
         </p>
 
+        {/* BUYING AND SELLING SERVICES */}
+        <h3 className="text-xl font-semibold mb-4">
+          Buy Used CNC Machines & Industrial Equipment
+        </h3>
+
+        <p className="text-gray-700 mb-10 leading-relaxed">
+          Manufacturers purchase used CNC machinery for many reasons,
+          including expanding production capacity, replacing existing
+          equipment, adding new manufacturing capabilities, and managing
+          capital expenditures. Concord Machine Tools offers buyers access
+          to used CNC mills, machining centers, turning centers, lathes,
+          grinders, and other industrial machinery. Our team can also assist
+          with sourcing equipment when a particular machine, manufacturer,
+          or configuration is not currently listed in our inventory.
+          Visit our{' '}
+          <Link
+            href="/inventory"
+            className="text-blue-600 underline"
+          >
+            used machinery inventory
+          </Link>{' '}
+          to see currently available equipment.
+        </p>
+
+        <h3 className="text-xl font-semibold mb-4">
+          Sell Used CNC Machines & Industrial Machinery
+        </h3>
+
+        <p className="text-gray-700 mb-6 leading-relaxed">
+          Concord Machine Tools works with manufacturers, machine shops,
+          and industrial facilities looking to sell used CNC machines and
+          surplus manufacturing equipment. We evaluate individual machines,
+          multiple-machine packages, and larger groups of machinery from
+          facilities undergoing equipment changes, consolidation, or closure.
+          Depending on the equipment and circumstances, we may offer an
+          outright purchase or discuss a brokered sale.
+        </p>
+
+        <p className="text-gray-700 mb-10 leading-relaxed">
+          An outright purchase allows Concord to acquire machinery directly
+          for resale through our inventory. For certain late-model or
+          higher-value machines, a brokered transaction may provide an
+          alternative. In these situations, equipment can often remain at
+          the seller's facility for buyer inspection, allowing prospective
+          purchasers to evaluate the machine in its existing operating
+          environment. The appropriate approach depends on the machine,
+          condition, market demand, and seller's objectives. Learn more about
+          our{' '}
+          <Link
+            href="/sell"
+            className="text-blue-600 underline"
+          >
+            used machinery purchasing and brokerage services
+          </Link>
+          .
+        </p>
+
+        <h3 className="text-xl font-semibold mb-4">
+          Used Machinery Valuations, Consulting & Equipment Sourcing
+        </h3>
+
+        <p className="text-gray-700 mb-10 leading-relaxed">
+          Determining the fair market value of used industrial machinery
+          requires consideration of equipment age, specifications,
+          configuration, condition, operating hours, market demand, and
+          comparable equipment availability. Concord Machine Tools assists
+          manufacturers with machinery evaluations, selling guidance,
+          surplus equipment assessments, and equipment sourcing. Our
+          consulting services can help businesses evaluate individual
+          machines as well as larger machinery inventories. Learn more about
+          our{' '}
+          <Link
+            href="/consulting"
+            className="text-blue-600 underline"
+          >
+            machinery consulting and valuation services
+          </Link>
+          .
+        </p>
+
+        {/* EQUIPMENT CATEGORIES */}
         <h3 className="text-xl font-semibold mb-4">
           Used CNC Machines, Metalworking & Fabrication Equipment
         </h3>
@@ -286,7 +364,7 @@ export default async function HomePage() {
           lathes, manual mills, manual lathes, surface and cylindrical
           grinders, EDM equipment, press brakes, stamping presses, plate
           rolls, fabrication machinery, inspection equipment, and other
-          industrial manufacturing assets. Explore our major equipment
+          industrial manufacturing assets. Explore our primary equipment
           categories:
           {' '}
           <Link
@@ -312,115 +390,45 @@ export default async function HomePage() {
           .
         </p>
 
-        <h3 className="text-xl font-semibold mb-4">
-          Buy Used CNC Machines & Industrial Equipment
-        </h3>
-
-        <p className="text-gray-700 mb-10 leading-relaxed">
-          Purchasing quality used CNC machinery can help manufacturers
-          expand production capacity, reduce capital investment, and
-          acquire equipment without the lead times sometimes associated
-          with ordering new machines. From production CNC lathes and
-          machining centers to specialized fabrication and metalworking
-          equipment, used machinery offers buyers additional options when
-          planning equipment purchases. Our team can help you review
-          available machines and discuss sourcing opportunities when a
-          particular model or configuration is not listed in our inventory.
-        </p>
-
-        <h3 className="text-xl font-semibold mb-4">
-          Sell Your Used CNC Machines & Surplus Machinery
-        </h3>
-
-        <p className="text-gray-700 mb-10 leading-relaxed">
-          Concord Machine Tools also purchases used CNC machines and
-          industrial equipment from manufacturers, machine shops, and
-          businesses throughout the United States. Whether you are
-          replacing older equipment, selling surplus machinery, liquidating
-          idle assets, or transitioning manufacturing operations, we can
-          review your equipment and discuss a potential purchase.
-          We evaluate a wide range of machinery, including CNC machining
-          centers, lathes, grinders, fabrication equipment, and complete
-          manufacturing assets. Visit our{' '}
-          <Link
-            href="/sell"
-            className="text-blue-600 underline"
-          >
-            Sell Your Machinery
-          </Link>{' '}
-          page to learn more.
-        </p>
-
-        <h3 className="text-xl font-semibold mb-4">
-          Machinery Valuations, Consulting & Equipment Sourcing
-        </h3>
-
-        <p className="text-gray-700 mb-10 leading-relaxed">
-          Establishing the fair market value of used industrial machinery
-          requires an understanding of equipment specifications, age,
-          condition, configuration, demand, and current market conditions.
-          Concord Machine Tools assists manufacturers with machinery
-          evaluations, selling guidance, and equipment sourcing. We can
-          help businesses assess surplus equipment, consider selling
-          options, and identify machinery that meets their manufacturing
-          requirements. Learn more about our{' '}
-          <Link
-            href="/consulting"
-            className="text-blue-600 underline"
-          >
-            machinery consulting services
-          </Link>
-          .
-        </p>
-
+        {/* WHY CONCORD */}
         <h3 className="text-xl font-semibold mb-6">
-          Why Choose Concord Machine Tools?
+          Why Work With Concord Machine Tools?
         </h3>
 
         <div className="space-y-6 text-gray-700 leading-relaxed">
           <p>
-            Since 2002, Concord Machine Tools has helped manufacturers
-            buy and sell used CNC machines, fabrication equipment, and
-            industrial machinery. Based in Michigan, we serve customers
-            throughout the United States and internationally, connecting
-            equipment buyers and sellers through our industry experience
-            and network of manufacturing contacts.
+            Established in 2002, Concord Machine Tools specializes in used
+            CNC machine tools and industrial manufacturing equipment. Based
+            in Michigan, we serve manufacturers, machine shops, and equipment
+            buyers and sellers throughout the United States and worldwide.
           </p>
 
           <p>
-            We specialize in CNC machining centers, CNC lathes, horizontal
-            and vertical machining centers, Swiss-type lathes, grinding
-            machines, EDM equipment, press brakes, stamping presses,
-            sheet metal fabrication equipment, and many other categories
-            of industrial machinery. Our inventory frequently features
-            respected manufacturers such as Haas, Mazak, Okuma, Doosan,
+            Our experience covers a wide range of machine tool categories,
+            including CNC machining centers, CNC lathes, horizontal and
+            vertical machining centers, Swiss-type lathes, grinding machines,
+            EDM equipment, press brakes, stamping presses, and sheet metal
+            fabrication equipment. Our inventory frequently features
+            established manufacturers such as Haas, Mazak, Okuma, Doosan,
             Makino, Hurco, FANUC, Amada, Mitsubishi, Mori Seiki, DMG MORI,
-            and many others.
+            and others.
           </p>
 
           <p>
-            We provide detailed machine specifications, photographs, and
-            available condition information to help buyers evaluate
-            equipment. Whether you are expanding your facility, replacing
-            existing machinery, or searching for a specific machine model,
-            our team can assist with identifying potential equipment
-            solutions.
+            Buyers can review machine specifications, photographs, and
+            available condition information to help evaluate equipment.
+            Sellers can discuss outright purchase opportunities, brokered
+            transactions, and the potential disposition of surplus machinery.
+            Our approach is based on the individual equipment, its market,
+            and the objectives of the buyer or seller.
           </p>
 
           <p>
-            Our business also focuses on purchasing surplus machinery and
-            helping manufacturers evaluate equipment they no longer need.
-            From individual CNC machines to larger groups of industrial
-            assets, we work with businesses to discuss practical selling
-            and equipment disposition options.
-          </p>
-
-          <p>
-            Whether you are looking to buy used CNC machines, sell
-            industrial equipment, obtain a machinery valuation, or locate
-            a hard-to-find machine tool, Concord Machine Tools provides
-            the experience and industry connections to help with your
-            equipment needs.
+            Whether you are purchasing a used CNC machine, selling
+            manufacturing equipment, evaluating surplus machinery, or
+            searching for a specific machine tool, Concord Machine Tools
+            provides equipment knowledge and industry connections to help
+            move the process forward.
           </p>
         </div>
       </section>
