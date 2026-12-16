@@ -11,7 +11,7 @@ export const metadata: Metadata = {
       'Used CNC Machines for Sale | Concord Machine Tools',
   },
   description:
-    'Concord Machine Tools buys, sells, and brokers used CNC machines nationwide. Browse used CNC mills, lathes, machining centers, and industrial machinery or request a machinery valuation.',
+    'Concord Machine Tools buys, sells, and brokers used CNC machines nationwide. Browse used CNC mills, lathes, machining centers, or request a machinery valuation.',
   alternates: {
     canonical: 'https://www.concordmt.com',
   },
